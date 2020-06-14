@@ -6,9 +6,11 @@
 
 An eye shader with parallax refraction effect, iris caustic, environment reflection and scalable sclera/iris size.
 
+*Store link:*
+[[https://assetstore.unity.com/packages/slug/169876][Click]]
+
 [[https://github.com/i8934223a/UnityAssetStore/blob/master/66e8af17-9ebe-4b35-b3b4-85b4822c4e15.png]]
 
-Store link:
-[[https://assetstore.unity.com/packages/slug/169876][Click]]
+[[https://github.com/i8934223a/UnityAssetStore/blob/master/c494fc5c-b909-4b83-8fba-108d127b343e.jpg]]
 
 Package includes surface shader, HDRP 7.1+ version, and URP 7.1+ version.
