@@ -8,3 +8,7 @@ An eye shader with parallax refraction effect, iris caustic, environment reflect
 
 [[https://github.com/i8934223a/UnityAssetStore/blob/master/66e8af17-9ebe-4b35-b3b4-85b4822c4e15.png]]
 
+Store link:
+[[https://assetstore.unity.com/packages/slug/169876][Click]]
+
+Package includes surface shader, HDRP 7.1+ version, and URP 7.1+ version.
